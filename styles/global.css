@@ -1,0 +1,149 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* cores */
+  --background-primary: #F4F5FB;
+  --background-secondary: #FFFFFF;
+  --color-brand: #CA3884;
+  --color-brand-hover: #A52C6B;
+  --color-danger: #C93847;
+  --content-primary: #080B12;
+  --content-secondary: #374151;
+  --content-tertiary: #9CA3AF;
+  --always-white: #FFFFFF;
+  --border-primary: #D1D5DB;
+  --border-hover: #B9C2D0;
+
+  /* tipografia */
+  --ff: 'Inter', sans-serif;
+  --fs-md: 1.5rem;
+  --fs-base: 1rem;
+  --fs-sm: .875rem;
+
+  --fw-bold: 700;
+  --fw-semibold: 600;
+  --fw-medium: 500;
+
+  --title: var(--fw-bold) var(--fs-md)/2rem var(--ff);
+  --label:  var(--fs-base)/1.25rem var(--ff);
+  --paragraph: var(--fw-medium) var(--fs-base)/1.25rem var(--ff);
+  --link: var(--fw-medium) var(--fs-sm)/1rem var(--ff);
+
+}
+
+body {
+  background-color: var(--background-primary);
+}
+
+h1 {
+  font: var(--title);
+  color: var(--content-primary);
+}
+
+p, span {
+  font: var(--label);
+}
+
+label {
+  font: var(--paragraph);
+  color: var(--content-secondary);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  --max-width: 40rem;
+  max-width: var(--max-width);
+  margin-inline: auto;
+}
+
+body > header {
+  margin-top: 1.56rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+main > header {
+  margin-top: 3.875rem;
+ 
+  & > div {
+    margin-bottom: 1rem;
+
+    & a {
+      font: var(--link);
+      color: var(--color-brand);
+    }
+  }
+}
+
+.shop-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  max-height: 40vh;
+  overflow-y: auto;
+}
+
+.content-list {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--background-secondary);
+  display: flex;
+  align-items: center;
+  padding: .75rem .5rem;
+  border-radius: .75rem;
+}
+
+.alert-remove {
+  margin-top: 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--color-danger);
+  color: var(--always-white);
+  padding: .75rem;
+  border-radius: .75rem;
+  display: none;
+  transition: 200ms all;
+  align-items: center;
+
+  margin-bottom: 4rem;
+
+  & > div {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+  }
+
+  & span {
+    display: flex;
+  }
+}
+
+.display-block {
+  display: flex;
+}
+
+@media (width < 80em) {
+  .container {
+    --max-width: 20rem;
+  }
+
+  body > header {
+    display: none;
+  }
+
+  main > header {
+    margin-top: 2rem;
+  }
+
+}
+
+
+

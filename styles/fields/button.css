@@ -1,0 +1,14 @@
+form button {
+  border: none;
+  padding: .625rem 1.25rem;
+  border-radius: .75rem;
+  background-color: var(--color-brand);
+  min-width: 10rem;
+  color: var(--always-white);
+  transition: 200ms all;
+}
+
+form button:hover {
+  background-color: var(--color-brand-hover);
+}
+

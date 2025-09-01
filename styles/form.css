@@ -1,0 +1,14 @@
+@import url(./fields/index.css);
+
+form {
+  display: flex;
+  gap: 1rem;
+  margin-top:  2.5rem;
+}
+
+@media (width < 80em) {
+  form {
+    display: grid;
+    
+  }
+}

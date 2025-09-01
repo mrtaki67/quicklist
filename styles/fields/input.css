@@ -1,0 +1,19 @@
+input {
+  width: 100%;
+  appearance: none;
+  padding: .6875rem 1.125rem;
+  border-radius: .75rem;
+  border: 2px solid var(--border-primary);
+  background-color: var(--background-secondary);
+  transition: 100ms all;
+  outline: none;
+
+}
+
+input:hover {
+  border: 2px solid var(--border-hover);
+}
+
+input:focus {
+  border: 2px solid var(--color-brand);
+}

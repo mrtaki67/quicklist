@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles/index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz@0,14..32;1,14..32&display=swap" rel="stylesheet">
+  <title>QuickList - Compras da Semana</title>
+</head>
+<body>
+  <header class="container">
+    <img src="assets/logo.svg" alt="QuickList">
+  </header>
+  <main>
+    <header class="container">
+      <div>
+        <a href="#"><img src="assets/icons/link-button.svg" alt=""></a>
+      </div>
+      <h1>Compras da semana</h1>
+    </header>
+
+    <form id="form-list" class="container">
+      <input id="item-input" name="item-input" type="text" placeholder="Adicione um novo item" required>
+      <button type="submit">
+        Adicionar item
+      </button>
+    </form>
+
+    <div class="shop-list container">
+      <div class="content-list">
+        <div class="checkbox-wrapper">
+          <input type="checkbox" name="items" id="item-1">
+          <div class="checkbox-img"></div>
+          <label for="item-1">Pão de forma</label>
+        </div>
+        
+        <span class="btn-delete">
+          <img src="assets/icons/delete.svg" alt="delete">
+        </span>
+      </div>
+
+      <div class="content-list">
+        <div class="checkbox-wrapper">
+          <input type="checkbox" name="items" id="item-2">
+          <div class="checkbox-img"></div>
+          <label for="item-2">Café preto</label>
+        </div>
+        <span class="btn-delete">
+          <img src="assets/icons/delete.svg" alt="delete">
+        </span>
+      </div>
+
+      <div class="content-list">
+        <div class="checkbox-wrapper">
+          <input type="checkbox" name="items" id="item-3">
+          <div class="checkbox-img"></div>
+          <label for="item-3">Suco de laranja</label>
+        </div>
+        <span class="btn-delete">
+          <img src="assets/icons/delete.svg" alt="delete">
+        </span>
+      </div>
+
+      <div class="content-list">
+        <div class="checkbox-wrapper">
+          <input type="checkbox" name="items" id="item-4">
+          <div class="checkbox-img"></div>
+          <label for="item-4">Bolacha</label>
+        </div>
+        <span class="btn-delete">
+          <img src="assets/icons/delete.svg" alt="delete">
+        </span>
+      </div>
+    </div>
+
+    <div class="alert-remove container">
+      <div>
+        <img src="assets/icons/warning-circle-filled.svg" alt="">
+        <span>O item foi removido da lista</span>
+      </div>
+      <span id="close-alert">
+        <img src="assets/icons/close-button.svg" alt="">
+      </span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
